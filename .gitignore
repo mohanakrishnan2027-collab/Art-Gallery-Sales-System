@@ -1,0 +1,9 @@
+node_modules/
+dist/
+backend/target/
+backend/art_gallery_db.mv.db
+backend/art_gallery_db.trace.db
+*.log
+.env
+.env.*
+!.env.example
